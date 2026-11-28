@@ -5,7 +5,7 @@
 **Transformo dados brutos em decisões** — análise de dados, BI, geoprocessamento e automação com IA.
 
 - 📊 Analiso dados com **Python** e **SQL** e construo dashboards em **Excel** e **Power BI**
-- 🗺️ Faço **análises espaciais** e mapas interativos (GeoPandas, QGIS, Folium)
+- 🗺️ Faço **geoprocessamento** para projetos ambientais e de carbono (REDD+ e ARR, metodologias Verra e Cercarbono): monitoramento de desmatamento, biomassa, viabilidade de áreas, comunidades do entorno e cartografia (GeoPandas, rasterio, QGIS)
 - ⚙️ Automatizo relatórios e rotinas, e uso **IA (LLMs)** para classificar e resumir textos
 - 🌐 Portfólio: **[ailtoncastro22.github.io](https://ailtoncastro22.github.io)**
 - 💼 LinkedIn: **[linkedin.com/in/ailton-mereles/](https://www.linkedin.com/in/ailton-mereles/)**
@@ -32,6 +32,10 @@
 | [⚙️ Automação de Relatórios](https://github.com/ailtoncastro22/06-automacao-relatorios) | Automação | Planilhas → Excel + PDF + e-mail |
 | [🤖 Classificador com IA](https://github.com/ailtoncastro22/07-classificador-ia-textos) | IA | Claude API com saída estruturada × scikit-learn |
 | [🔁 Pipeline ETL](https://github.com/ailtoncastro22/08-pipeline-etl-dados) | Dados | Data warehouse em modelo estrela com testes |
+| [🛰️ Monitoramento de Alertas](https://github.com/ailtoncastro22/09-monitoramento-alertas-desmatamento) | Geo | DETER + GLAD + MapBiomas consolidados em relatório mensal |
+| [🌲 Biomassa e Carbono](https://github.com/ailtoncastro22/10-biomassa-estoque-carbono) | Geo | Inventário florestal, incerteza e validação de mapa de satélite |
+| [🌱 Viabilidade ARR](https://github.com/ailtoncastro22/11-viabilidade-areas-restauracao) | Geo | Elegibilidade e multicritério em raster, ranking de imóveis CAR |
+| [🏘️ Comunidades + Cartografia](https://github.com/ailtoncastro22/12-comunidades-entorno-cartografia) | Geo | DBSCAN em endereços do CNEFE e série de mapas padronizada |
 
 ## 📫 Contato
 ailtoncastro22@gmail.com
