@@ -7,7 +7,7 @@
 - 📊 Analiso dados com **Python** e **SQL** e construo dashboards em **Excel** e **Power BI**
 - 🗺️ Faço **geoprocessamento** para projetos ambientais e de carbono (REDD+ e ARR, metodologias Verra e Cercarbono): monitoramento de desmatamento, rastreabilidade para o EUDR, biomassa, viabilidade de áreas, comunidades do entorno e cartografia (GeoPandas, rasterio, QGIS)
 - ⚙️ Automatizo relatórios e rotinas, e uso **IA (LLMs)** para classificar e resumir textos
-- 🌐 Portfólio: **[ailtoncastro22.github.io](https://ailtoncastro22.github.io)**, com uma demo interativa de cada projeto (painéis, mapas, console SQL e classificador rodando no navegador)
+- 🌐 Portfólio: **[ailtoncastro22.github.io](https://ailtoncastro22.github.io)** · [English version](https://ailtoncastro22.github.io/?lang=en), com uma demo interativa de cada projeto (painéis, mapas, console SQL e classificador rodando no navegador)
 - 💼 LinkedIn: **[linkedin.com/in/ailton-mereles/](https://www.linkedin.com/in/ailton-mereles/)**
 
 ## 🛠️ Stack
@@ -36,6 +36,7 @@
 | [🌲 Biomassa e Carbono](https://github.com/ailtoncastro22/10-biomassa-estoque-carbono) | Geo | Inventário florestal, incerteza e validação de mapa de satélite |
 | [🌱 Viabilidade ARR](https://github.com/ailtoncastro22/11-viabilidade-areas-restauracao) | Geo | Elegibilidade e multicritério em raster, ranking de imóveis CAR |
 | [🏘️ Comunidades + Cartografia](https://github.com/ailtoncastro22/12-comunidades-entorno-cartografia) | Geo | DBSCAN em endereços do CNEFE e série de mapas padronizada |
+| [🔎 Due Diligence de Fazendas](https://github.com/ailtoncastro22/14-due-diligence-socioambiental) | Geo | 16 checagens ambientais, fundiárias e sociais por imóvel, com veredito para crédito, EUDR e carbono |
 | [🐄 EUDR: Carne Bovina](https://github.com/ailtoncastro22/13-eudr-rastreabilidade-bovinos) | Geo | Diligência devida do regulamento europeu com rastreio de fornecedores indiretos por GTA |
 
 ## 📫 Contato
