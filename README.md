@@ -40,6 +40,7 @@
 | [🐄 EUDR: Carne Bovina](https://github.com/ailtoncastro22/13-eudr-rastreabilidade-bovinos) | Geo | Diligência devida do regulamento europeu com rastreio de fornecedores indiretos por GTA |
 | [🌳 Áreas para REDD+](https://github.com/ailtoncastro22/15-avaliacao-areas-redd) | Geo | Mapa de risco de desmatamento validado, linha de base e créditos estimados por área candidata |
 | [🧭 Pré-viabilidade de Carbono](https://github.com/ailtoncastro22/16-previabilidade-carbono) | Geo | REDD+, ARR e IFM lado a lado por imóvel, com VPL, preço de equilíbrio e parecer go/no-go |
+| [📊 Painel da Carteira REDD+](https://github.com/ailtoncastro22/17-painel-carteira-redd) | BI | Acompanhamento de 6 projetos de carbono: desmatamento × linha de base, créditos, vendas, alertas e marcos |
 
 ## 📫 Contato
 ailtoncastro22@gmail.com
