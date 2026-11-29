@@ -5,7 +5,7 @@
 **Transformo dados brutos em decisões** — análise de dados, BI, geoprocessamento e automação com IA.
 
 - 📊 Analiso dados com **Python** e **SQL** e construo dashboards em **Excel** e **Power BI**
-- 🗺️ Faço **geoprocessamento** para projetos ambientais e de carbono (REDD+ e ARR, metodologias Verra e Cercarbono): monitoramento de desmatamento, rastreabilidade para o EUDR, biomassa, viabilidade de áreas, comunidades do entorno e cartografia (GeoPandas, rasterio, QGIS)
+- 🗺️ Faço **geoprocessamento** para projetos ambientais e de carbono (REDD+, ARR e IFM, metodologias Verra e Cercarbono): avaliação e pré-viabilidade de áreas, monitoramento de desmatamento, rastreabilidade para o EUDR, biomassa, viabilidade de áreas, comunidades do entorno e cartografia (GeoPandas, rasterio, QGIS)
 - ⚙️ Automatizo relatórios e rotinas, e uso **IA (LLMs)** para classificar e resumir textos
 - 🌐 Portfólio: **[ailtoncastro22.github.io](https://ailtoncastro22.github.io)** · [English version](https://ailtoncastro22.github.io/?lang=en), com uma demo interativa de cada projeto (painéis, mapas, console SQL e classificador rodando no navegador)
 - 💼 LinkedIn: **[linkedin.com/in/ailton-mereles/](https://www.linkedin.com/in/ailton-mereles/)**
@@ -38,6 +38,8 @@
 | [🏘️ Comunidades + Cartografia](https://github.com/ailtoncastro22/12-comunidades-entorno-cartografia) | Geo | DBSCAN em endereços do CNEFE e série de mapas padronizada |
 | [🔎 Due Diligence de Fazendas](https://github.com/ailtoncastro22/14-due-diligence-socioambiental) | Geo | 16 checagens ambientais, fundiárias e sociais por imóvel, com veredito para crédito, EUDR e carbono |
 | [🐄 EUDR: Carne Bovina](https://github.com/ailtoncastro22/13-eudr-rastreabilidade-bovinos) | Geo | Diligência devida do regulamento europeu com rastreio de fornecedores indiretos por GTA |
+| [🌳 Áreas para REDD+](https://github.com/ailtoncastro22/15-avaliacao-areas-redd) | Geo | Mapa de risco de desmatamento validado, linha de base e créditos estimados por área candidata |
+| [🧭 Pré-viabilidade de Carbono](https://github.com/ailtoncastro22/16-previabilidade-carbono) | Geo | REDD+, ARR e IFM lado a lado por imóvel, com VPL, preço de equilíbrio e parecer go/no-go |
 
 ## 📫 Contato
 ailtoncastro22@gmail.com
